@@ -1,0 +1,129 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6fa;
+    color: #172033;
+}
+
+.navbar {
+    background: #101b35;
+    color: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+.nav-links a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+.container {
+    width: 85%;
+    margin: 35px auto;
+    min-height: 65vh;
+}
+
+.hero {
+    background: #172b55;
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+    border-radius: 12px;
+    margin-bottom: 35px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.product-card, .detail-card {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+}
+
+.product-image {
+    font-size: 65px;
+    padding: 15px;
+}
+
+.product-image.large {
+    font-size: 100px;
+}
+
+.btn {
+    display: inline-block;
+    background: #2255bb;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    margin: 7px 3px;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.secondary {
+    background: #172b55;
+}
+
+.danger {
+    background: #d73535;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 18px;
+    margin: 12px 0;
+    border-radius: 8px;
+}
+
+.alert {
+    background: #e0f4e6;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+}
+
+footer {
+    text-align: center;
+    background: #101b35;
+    color: white;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        width: 92%;
+    }
+
+    .navbar {
+        padding: 15px;
+    }
+}

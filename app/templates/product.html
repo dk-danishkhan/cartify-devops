@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{% block title %}{{ product.name }} - Cartify{% endblock %}
+
+{% block content %}
+<div class="detail-card">
+    <div class="product-image large">{{ product.emoji }}</div>
+    <h1>{{ product.name }}</h1>
+    <p>{{ product.description }}</p>
+    <h2>₹{{ product.price }}</h2>
+
+    <form action="{{ url_for('add_to_cart', product_id=product.id) }}"
+          method="POST">
+        <button class="btn" type="submit">Add to Cart</button>
+    </form>
+
+    <a href="/">Back to Products</a>
+</div>
+{% endblock %}
